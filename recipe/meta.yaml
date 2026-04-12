@@ -1,5 +1,5 @@
 {% set name = "nucleopt" %}
-{% set version = "1.0.5" %}
+{% set version = "2.0.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/nucleopt-{{ version }}.tar.gz
-  sha256: d44f6957b3181f7144daf70d6d33957a865b8a9a14eabc2cb656b33a0e485cbb
+  sha256: 2ea0976183c4396db01c0802e04acb91e1ded529c6d62c5480d33d65b14b20a8
 
 build:
   noarch: python
